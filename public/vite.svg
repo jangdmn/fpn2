@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="vite-gradient" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#41d1ff" />
+      <stop offset="1" stop-color="#bd34fe" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#vite-gradient)" />
+  <path
+    d="M43 18.5 33.75 40.2c-.35.83-1.55.87-1.96.06L28.4 33h-7.9c-.76 0-1.23-.82-.86-1.5L26 18.5c.34-.64 1.31-.66 1.68-.03l5.04 8.47 6.1-8.43c.47-.64 1.47-.6 1.9.06Z"
+    fill="#f4f4f5"
+  />
+</svg>
